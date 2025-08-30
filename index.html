@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dice Game</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+<div class="game-container" data-aos="flip-up" data-aos-duration="1200">
+  <h1 class="head1" data-aos="slide-up" data-aos-duration="3000">🎲 Dice Game</h1>
+  <div class="dice-row">
+    <div>
+      <h2 data-aos="slide-up" data-aos-duration="3000" id="player1Name">Player 1</h2>
+      <div id="dice1" class="dice" data-aos="zoom-in" data-aos-duration="3000">🎲</div>
+    </div>
+    <div>
+      <h2 data-aos="slide-up" data-aos-duration="3000" id="player2Name">Player 2</h2>
+      <div id="dice2" class="dice" data-aos="zoom-in" data-aos-duration="3000">🎲</div>
+    </div>
+  </div>
+  <button onclick="roll()" data-aos="fade-down" data-aos-duration="3000">Roll Dice</button>
+  <h2 id="result" data-aos="zoom-in" data-aos-duration="2500">Let's play!</h2>
+  <div id="scoreboard">
+    <p id="score1"></p>
+    <p id="score2"></p>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
